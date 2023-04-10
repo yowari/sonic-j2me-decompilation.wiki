@@ -1,5 +1,3 @@
-# Introduction
-
 In this article/doc/guide/whatever, we discuss the journey on how I reverse engineer the *J2ME* version of *Sonic the Hedgehog* AKA *Sonic the Hedgehog: Part one* (*Sonic the Hedgehog: Part two* is not adressed yet).
 
 Sonic the Hedgehog is one of the greatest video game ever created, and with big success comes lot of ports. Nearly each console have a version of Sonic the Hedgehog game. Generally, when the machine have enough power, the port uses the *Sega Genesis/Mega Drive* emulator to make the game run. When the machine is a potato, it uses a special version rewritten and recompiled for the target (like the *GameBoy Advance* port).
